@@ -25,8 +25,7 @@ Open-Meteo Historical Weather API (https://archive-api.open-meteo.com/v1/archive
 
 # ДЗ 2: Сбор данных
 
-###Запуск сборщика:
-```bash
+##Запуск сборщика:
 python3 src/collect.py
 
 ##Параметры запроса и их смысл
